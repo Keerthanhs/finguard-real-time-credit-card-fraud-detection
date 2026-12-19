@@ -1,4 +1,7 @@
-# FinGuard – Real-Time Credit Card Fraud Detection
+# FinGuard – Real-Time Credit Card Fraud Detection'
+
+<img width="842" height="342" alt="image" src="https://github.com/user-attachments/assets/945533fe-e767-4aff-a6ce-086203344dfd" />
+
 
 An end-to-end real-time data engineering project built using **Databricks**, **Apache Kafka**, **PySpark**, and **Spark Structured Streaming** to identify suspicious credit card transactions and generate real-time fraud alerts.
 
