@@ -115,13 +115,3 @@ Through this project, I gained practical experience in:
 - Building data quality checks and monitoring solutions.
 - Integrating multiple data sources into a unified data platform.
 
-## Project Information
-
-**Project:** FinGuard – Real-Time Credit Card Fraud Detection  
-**Platform:** Databricks Free Edition  
-**Architecture:** Medallion Architecture (Bronze → Silver → Gold)  
-**Project Duration:** 4 Months
-
----
-
-*Built as an end-to-end data engineering project to explore real-time data ingestion, stream processing, fraud detection, and analytics using the Databricks ecosystem.*
